@@ -2,7 +2,7 @@
 
 **First-year Computer Science and AI student at Teesside University London** | Python | Git and GitHub | Testing | Databases and System Design
 
-I build small, well-tested software projects and I'm developing my skills in system design (UML) and SQL Server databases. I'm interested in [your target area, e.g. software development / data / AI / cybersecurity] and I'm looking for [internship / placement / graduate role / networking opportunities].
+I build small, well-tested software projects and I'm developing my skills in system design (UML) and SQL Server databases. I'm interested in aerospace software engineering, where reliable, safety-focused code matters and I'm looking for [internship / placement / graduate role / networking opportunities].
 
 ## What I'm working on
 - Building a Python portfolio of tested, documented projects (calculator, to-do list, password checker, Caesar cipher and more)
@@ -18,7 +18,7 @@ I build small, well-tested software projects and I'm developing my skills in sys
 | Design and data | UML (Draw.io), SQL Server, ERDs *(in progress)* |
 
 ## Featured work
-- [System Design Portfolio](https://github.com/aevixx2019/system-design-portfolio): UML and SQL documentation for my 2030 app idea *(in progress)*
+- [System Design Portfolio](https://github.com/aevixx2019/system-design-portfolio): UML and SQL documentation for SkyTrace 2030, a flight carbon-tracking app concept *(in progress)*
 - [CS Year 1 Portfolio](https://github.com/aevixx2019/cs-year1-portfolio): six Python projects with unit tests, GitHub Actions CI and learning notes
 
 ## Connect
