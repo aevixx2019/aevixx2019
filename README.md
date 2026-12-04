@@ -1,0 +1,29 @@
+# Hi, I'm [Your Name]
+
+**First-year Computer Science and AI student at Teesside University London** | Python | Git and GitHub | Testing | Databases and System Design
+
+I build small, well-tested software projects and I'm developing my skills in system design (UML) and SQL Server databases. I'm interested in [your target area, e.g. software development / data / AI / cybersecurity] and I'm looking for [internship / placement / graduate role / networking opportunities].
+
+## What I'm working on
+- Building a Python portfolio of tested, documented projects (calculator, to-do list, password checker, Caesar cipher and more)
+- System Design module: requirements (MoSCoW), user stories, UML diagrams and an SQL Server database
+- Developing: [one honest skill gap, e.g. object-oriented design, SQL optimisation, cloud basics]
+
+## Skills
+| Area | Tools |
+|---|---|
+| Programming | Python |
+| Quality | pytest, GitHub Actions (CI), unit testing |
+| Version control | Git, GitHub, issues and commits |
+| Design and data | UML (Draw.io), SQL Server, ERDs *(in progress)* |
+
+## Featured work
+- [System Design Portfolio](https://github.com/aevixx2019/system-design-portfolio): UML and SQL documentation for my 2030 app idea *(in progress)*
+- [CS Year 1 Portfolio]: Python projects with automated tests *(make this repo public to link it)*
+
+## Connect
+- LinkedIn: [add your URL]
+- Email: [add professional email]
+
+## Professional goals
+[Two or three sentences in your own words: the role you want, the industry, and what you want to learn this year.]
