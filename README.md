@@ -19,7 +19,7 @@ I build small, well-tested software projects and I'm developing my skills in sys
 
 ## Featured work
 - [System Design Portfolio](https://github.com/aevixx2019/system-design-portfolio): UML and SQL documentation for my 2030 app idea *(in progress)*
-- [CS Year 1 Portfolio]: Python projects with automated tests *(make this repo public to link it)*
+- [CS Year 1 Portfolio](https://github.com/aevixx2019/cs-year1-portfolio): six Python projects with unit tests, GitHub Actions CI and learning notes
 
 ## Connect
 - LinkedIn: [add your URL]
