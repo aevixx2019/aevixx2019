@@ -1,4 +1,4 @@
-# Aspiring aerospace software engineer
+# Hi, I'm Ali | Aspiring aerospace software engineer
 
 **Computer Science and AI student (4-year course with a placement year) at Teesside University London**
 
